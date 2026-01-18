@@ -1,0 +1,33 @@
+
+# Introduction
+This week was more so an introduction to the course more than anything. It mostly went over the syllabus and expectations for this class. Despite that we did get a basic assignment that did introduce us to some tools, as well as basic information for what Penetration testing actually is. Really it is quite interesting, once you get into what Ethical hacking is, on just how much paperwork you actually have to do and how strict the rules you have to follow are to maintain integrity. 
+
+
+# Tools
+This is a basic section giving an overview of the tools that we used for this week and what they do
+
+### theHarvester 
+theHarvester is a tool that allows the passive reconnaissance of a target, gathering information on `emails addresses` and `subdomains` related to the target. Its great for the early stages of reconnaissance.
+
+### Netcraft
+Netcraft is a website that allows you to generate a report on any site that is publicly available. 
+
+It will give you an overview of a sites:
+- Background
+- Network
+- IP Geolocation
+- SSL/TLS
+- Sender Policy Framework
+- DMARC
+- Web Trackers
+- Site Technology
+
+The one thing you have to keep in mind is that you need to go to a subdomain (`sitereport.netcraft.com`) to access this rather than the regular webpage.
+
+### Metagoofil 
+Metagoofil is a google scraper that automates finding files based on a specific target and file type and downloads them for you. This allows you to run an Exiftool on the found results (if you get any) letting you get Metadata on your target. 
+
+When in doubt you could always go back to google dorking, but google has begun cracking down on how much info they scrape on sites.
+
+> [!NOTE]
+> This tool can be broken due to how frequently google patches its API
