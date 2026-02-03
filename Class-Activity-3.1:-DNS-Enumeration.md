@@ -1,98 +1,64 @@
-Git Commands:
+# What is DNS Enumeration
+DNS enumeration is a process used to uncover all DNS records associated with a domain. This can be used both by Threat actors or Security Professionals since the information is useful to both sides. Essentially it looks for any and all Hostnames, DNS record names, DNS record types, TTLs, and IP addresses related to a domain name. 
+
+# Interactive commands and their flags
+This section shows the 
+
+
+## DNS/Networking Commands:
+- `nslookup <host>`
+  - Queries DNS to resolve the specified host using default settings.
+- `dig axfr <host>`
+- `dig @<dns_server> +short <domain_name>`
+
+Flags/query types:
+- `axfr`
+  - Requests a full DNS zone transfer for the specified host.
+- `@<dns_server>`
+  - Specifies which DNS server to query instead of the system default.
+- `+short`
+  - Displays a concise response, showing only the answer data.
+
+## Nmap
+For this lab I used the following nmap commands: 
+- `nmap -Pn -p <port number> --open <IP range> -oG <output file>`
+- `nmap -sL -q <IP range> -r --dns-servers <IP address>`
+
+Flags:
+Here are the used flags and an explanation of what they do:
+- `-Pn`
+  - Disables host discovery and treats all hosts as online.
+- `-p`
+  - Specifies the port or ports to scan.
+- `--open`
+  - Shows only hosts with open ports.
+- `-oG`
+  - Outputs results in grepable format. Easier to parse with the `grep` command.
+- `-sL`
+  - Performs a list scan without sending packets.
+- `-q`
+  - Runs in quiet mode with minimal output.
+- `-r`
+  - Scans ports in sequential order.
+- `--dns-servers`
+  - Uses the specified DNS server for name resolution.
+- `<port number> 
+  - specific port number. Can be single, range, or list. ("x" "x,x" "x-x")
+- `<IP range>`
+  - A range of IP addresses using CIDR. (10.0.0.0/24)
+- `<IP address> 
+  - Single IP
+
+
+## grep commands
+- `grep -E <pattern>`
+- `grep -v <pattern>`
+
+Flags:
+
+- `-E`
+  - Allows complex pattern matching. (Lets you use REGEX)
+- `-v`
+  - Inverts the match. Shows lines that don't match the pattern.
 
 
-git add -A
-
-
-git commit -m 'message'
-
-
-git push
-
-
-
-Directory and File Operations:
-
-
-ls
-
-
-mkdir directory_name
-
-
-mv source destination
-
-
-cd directory_name
-
-
-cat file_name
-
-
-vi file_name
-
-
-bash script.sh
-
-
-history | grep {pattern}
-
-
-
-DNS/Networking Commands:
-
-
-dig axfr <host>
-
-
-nslookup <host>
-
-
-nmap -Pn -p <port_number> --open --grepable <IP_range> -oG output_file
-
-
-nmap -h
-
-
-nmap -sL <IP_range>
-
-
-nmap -sL -q <IP_range> -r --dns-servers <IP_address>
-
-
-nmap -sL -r --dns-servers <IP_address> | grep (pattern)
-
-
-dig @8.8.8.8 +short <domain_name>
-
-
-dig @<dns_server> +short <domain_name>
-
-
-cat zt.txt | awk {print pattern}
-
-
-
-Script Execution:
-
-
-sudo bash script.sh
-
-
-
-Pattern Searching with grep:
-
-
-grep pattern
-
-
-grep -E pattern
-
-
-grep -oE pattern
-
-
-grep -v pattern
-
-
-grep -e pattern1 -e pattern2
