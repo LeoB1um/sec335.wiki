@@ -9,3 +9,8 @@ Overall this week had us doing initial recon on actual hosts now using things li
 
 - [[Week 2.1: Host Discovery]]
 - [[Week 2.2: Port Scanning]]
+
+## Week 3
+
+
+- [[Week 3.1: DNS Enumeration]]
