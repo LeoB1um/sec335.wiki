@@ -1,6 +1,8 @@
 # What is DNS Enumeration
 DNS enumeration is a process used to uncover all DNS records associated with a domain. This can be used both by Threat actors or Security Professionals since the information is useful to both sides. Essentially it looks for any and all Hostnames, DNS record names, DNS record types, TTLs, and IP addresses related to a domain name. 
 
+[More Information](https://www.recordedfuture.com/threat-intelligence-101/tools-and-techniques/dns-enumeration)
+
 # Interactive commands and their flags
 This section shows the 
 
