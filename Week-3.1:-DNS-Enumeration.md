@@ -4,7 +4,7 @@ DNS enumeration is a process used to uncover all DNS records associated with a d
 [More Information](https://www.recordedfuture.com/threat-intelligence-101/tools-and-techniques/dns-enumeration)
 
 # Interactive commands and their flags
-This section shows the 
+This section shows what commands I used and a short explanation of the various flags and variables.
 
 
 ## DNS/Networking Commands:
