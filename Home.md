@@ -11,6 +11,9 @@ Overall this week had us doing initial recon on actual hosts now using things li
 - [[Week 2.2: Port Scanning]]
 
 ## Week 3
+This week I learned about DNS enumeration, what it does and why it's important. Its interesting to think about how everything can be used to find a vulnerability in a system. Before this I wouldn't have thought that you could use DNS as a way to find viable entry points into a network. But I also suppose I never though about just how much information DNS actually contains on you/your network.
 
+I also learned about some new flags for `nmap` which you can find in the week 3.1 wiki page below. Out of all of them though my favorite has to be the fact that you can do parallel scans by just giving `nmap` a range of ips with `CIDR`. When I wrote `nmapDNS.sh` I was trying to figure out how to speed up the scan but was not able too. I couldn't figure out how to get the scan to do each individual scan faster than 2 seconds. But being able to send a whole range of IPs at the same time, *Muah* chefs kiss. I also used `nslookup` here, which ended up being a bit slower than `nmap`, but its also probably functioning in a different way that may allow it to function in places where `nmap` may not. The last command we used was `dig`. To be honest, I'm still not too sure on what `dig` actually does, but I'm gonna find out. 
 
 - [[Week 3.1: DNS Enumeration]]
+- [Week 3.1: Code](https://github.com/LeoB1um/sec335/tree/main/week03/3.1)
