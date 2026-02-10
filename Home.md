@@ -17,3 +17,12 @@ I also learned about some new flags for `nmap` which you can find in the week 3.
 
 - [[Week 3.1: DNS Enumeration]]
 - [Week 3.1: Code](https://github.com/LeoB1um/sec335/tree/main/week03/3.1)
+
+## Week 4
+Gosh I'm tired. For this week I still don't really understand hydra and how it works. Im curious on the different options it has and what other functionality it has. I also think I need to touch up on grep since that was my downfall on this particular assignment. 
+
+I also want to look more into shellshock. It was more so that I just used it rather than learned how to use it. I'm not really sure how to describe the feeling. 
+
+I do find it interesting how something can look so complicated but then can be so simple at the same time. 
+
+- [[Week 4.1: Cupcake Exploitation]]
