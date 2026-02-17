@@ -45,14 +45,14 @@ I also want to say that you should probably always use these flags. Since I feel
 Here are all the passwords I found for reference (also because I was warned that they may show up later in the semester)
 
 ## Http accounts
-<img width="50%" height="50%" alt="samhttp" src="https://github.com/user-attachments/assets/dd930204-53dc-47bf-b894-a61ef6478b6b" />
-<img width="50%" height="50% alt="bilbohttp" src="https://github.com/user-attachments/assets/22b40849-8035-4ba9-82cd-3b5f09c747a9" />
-<img width="50%" height="50%" alt="frodohttp" src="https://github.com/user-attachments/assets/7690814d-212f-4571-974b-afc84f669080" />
-<img width="50%" height="50%" alt="piphttp" src="https://github.com/user-attachments/assets/77941d03-f126-45ae-94e2-500b6b7ed04d" />
+<img width="80%" height="80%" alt="samhttp" src="https://github.com/user-attachments/assets/dd930204-53dc-47bf-b894-a61ef6478b6b" />
+<img width="80%" height="80%" alt="bilbohttp" src="https://github.com/user-attachments/assets/22b40849-8035-4ba9-82cd-3b5f09c747a9" />
+<img width="80%" height="80%" alt="frodohttp" src="https://github.com/user-attachments/assets/7690814d-212f-4571-974b-afc84f669080" />
+<img width="80%" height="80%" alt="piphttp" src="https://github.com/user-attachments/assets/77941d03-f126-45ae-94e2-500b6b7ed04d" />
 
 ## ssh accounts
-<img width="50%" height="50%" alt="samssh" src="https://github.com/user-attachments/assets/48cfe971-b9eb-4dee-9a86-382b819a4112" />
-<img width="50%" height="50%" alt="bilbossh" src="https://github.com/user-attachments/assets/f9267410-13e1-4256-8511-b775b6196c98" />
-<img width="50%" height="50%" alt="frodossh" src="https://github.com/user-attachments/assets/1bbde363-b809-4781-b00f-5773fd7bc138" />
-<img width="50%" height="50%" alt="pipssh" src="https://github.com/user-attachments/assets/586b19f9-24aa-4c01-aa85-054183b05ef6" />
+<img width="80%" height="80%" alt="samssh" src="https://github.com/user-attachments/assets/48cfe971-b9eb-4dee-9a86-382b819a4112" />
+<img width="80%" height="80%" alt="bilbossh" src="https://github.com/user-attachments/assets/f9267410-13e1-4256-8511-b775b6196c98" />
+<img width="80%" height="80%" alt="frodossh" src="https://github.com/user-attachments/assets/1bbde363-b809-4781-b00f-5773fd7bc138" />
+<img width="80%" height="80%" alt="pipssh" src="https://github.com/user-attachments/assets/586b19f9-24aa-4c01-aa85-054183b05ef6" />
 
