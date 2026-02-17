@@ -26,3 +26,21 @@ I also want to look more into shellshock. It was more so that I just used it rat
 I do find it interesting how something can look so complicated but then can be so simple at the same time. 
 
 - [[Week 4.1: Cupcake Exploitation]]
+
+## Week 5
+This week had us password cracking and for this weeks reflection we got a couple of guiding questions which I'm gonna answer here. 
+
+- **Are your own passwords guessable?**
+  - Starting with this, well yes and no. If you guess it, I don't care about that account, hence the lame password.
+- **Are they repeated over multiple systems and services?**
+  - Same with the first one. If I don't care, whats the point in coming up with a new password every time. But otherwise no.
+- **Are they included in lists such as rockyou?**
+  - With how I make passwords? I dunno. Guess and find out.
+- **ow can you improve your password tradecraft?**
+  - I could make my own language. Then I wouldn't be in any filters and it would be something unique to me and impossible to crack without bruteforceing while still making sense to me.
+- **What are you doing right?**
+  - Definitely length. I'm definitly above the danger line when it comes to password length. But also 2fa and password-less sign ins. Not relying only on passwords. 
+
+- [[Week 5.1: Password‐Guessing]]
+- [Week 5.1: Code](https://github.com/LeoB1um/sec335/tree/main/week05)
+
