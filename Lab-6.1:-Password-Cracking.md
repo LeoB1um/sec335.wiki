@@ -1,4 +1,4 @@
-https://markdownlivepreview.com/
+
 # Password Cracking with John the Ripper & Hashcat
 
 ## The /etc/shadow File Format
@@ -138,6 +138,7 @@ john --incremental unshadowed.txt
 ```
 
 ### Restore a session
+John saves a session every 10 minutes by default, so if you quit out of john (Ctrl-C) or it crashes for some reason you can restore from the last savepoint and keep going. Additionally if you have multiple sessions and you named them with `--session=NAME` you can do `--restore=NAME` to reopen that specific session
 
 ```bash
 john --restore
@@ -147,13 +148,14 @@ john --restore
 
 ## Cracking with Hashcat
 
-Hashcat works directly on **hash files**, not combined passwd+shadow files. Extract just the hashes first:
+Hashcat works directly on `hash files`, not combined passwd+shadow files which means you have to extract the hashes from `/etc/shadow` first with something like `awk` or `sed`:
 
 ```bash
 sudo awk -F: '($2 ~ /^\$/) {print $2}' /etc/shadow > hashes_only.txt
 ```
 
-### Basic wordlist attack
+### Wordlist attack
+From there you can use your hashfile and a wordlist like 
 
 ```bash
 hashcat -m <mode> hashes_only.txt /usr/share/wordlists/rockyou.txt
@@ -163,7 +165,7 @@ hashcat -m <mode> hashes_only.txt /usr/share/wordlists/rockyou.txt
 
 The `-m` flag tells hashcat which algorithm to use. It must match the `$id$` in your shadow file:
 
-| Shadow ID | Algorithm | Hashcat `-m` |
+| Shadow ID | Algorithm | Hashcat `-m` flag |
 |---|---|---|
 | `$1$` | MD5crypt | `500` |
 | `$5$` | SHA-256crypt | `7400` |
@@ -171,51 +173,51 @@ The `-m` flag tells hashcat which algorithm to use. It must match the `$id$` in 
 | `$y$` | yescrypt | `1560` |
 | `$2b$` / `$2y$` | bcrypt | `3200` |
 
-```bash
-# Example: cracking SHA-512crypt hashes
-hashcat -m 1800 hashes_only.txt /usr/share/wordlists/rockyou.txt
+### Lab command 
+For this lab we used the command:
 
-# Example: cracking MD5crypt hashes
-hashcat -m 500 hashes_only.txt /usr/share/wordlists/rockyou.txt
-```
+- `hashcat -m 1800 -a 0 -o cracked.txt unshadowed.txt /path/to/rockyou.txt
 
-### Rule-based attack
+#### breakdown
+- `hashcat`  
+  Runs the Hashcat program.
 
-```bash
-hashcat -m 1800 hashes_only.txt /usr/share/wordlists/rockyou.txt -r /usr/share/hashcat/rules/best64.rule
-```
+- `-m 1800`  
+  Hash type specification
 
-### Brute-force / mask attack
+- `-a 0`  
+  Attack mode.  
+  0 = Straight / Dictionary attack  
+  Tries each word in a wordlist as a password.
 
-```bash
-# All 8-character lowercase+digit combinations
-hashcat -m 1800 hashes_only.txt -a 3 ?l?l?l?l?d?d?d?d
-```
+- `-o cracked.txt`  
+  Output file.  
+
+- `unshadowed.txt`  
+  File containing password hashes to crack. Its the same file we made with the `unshadow` tool.
+
+- `/path/to/rockyou.txt`  
+  The wordlist being used.
 
 ### Show cracked passwords
+Since we specificed a file to output the cracked passwords, to see the results you can just `cat` the file.
 
-```bash
-hashcat -m 1800 hashes_only.txt --show
-```
-
----
+<br>
 
 ## Algorithm Reference
 
-When you look at a hash in `/etc/shadow`, the `$id$` prefix tells you exactly which algorithm was used. This is critical — passing the wrong format or mode to John or Hashcat will produce no results.
+When you look at a hash in `/etc/shadow`, the `$id$` prefix tells you exactly which algorithm was used. This is critical. Passing the wrong format or mode to John or Hashcat will produce no results.
 
-> **Full reference:** [https://www.man7.org/linux/man-pages/man3/crypt.3.html](https://www.man7.org/linux/man-pages/man3/crypt.3.html) — see the **"Glibc notes"** section for a complete table of `$id$` values and their corresponding algorithms.
+> **Full reference:** [https://www.man7.org/linux/man-pages/man3/crypt.3.html](https://www.man7.org/linux/man-pages/man3/crypt.3.html)  Look for the **"Glibc notes"** section for a complete table of `$id$` values and their corresponding algorithms.
 
 Quick-reference summary:
 
 | `$id$` prefix | Algorithm | Notes |
 |---|---|---|
-| `$1$` | MD5crypt | Old, fast, weak — easy to crack |
+| `$1$` | MD5crypt | Old, fast, weak  easy to crack |
 | `$2b$`, `$2y$` | bcrypt | Adaptive, common on BSD/macOS |
 | `$5$` | SHA-256crypt | Reasonable, configurable rounds |
 | `$6$` | SHA-512crypt | Default on most modern Linux distros |
 | `$y$` | yescrypt | Memory-hard, newest default on Debian/Ubuntu |
 
-The **salt** and **rounds** (where present, e.g. `$6$rounds=65536$...`) directly affect cracking speed. Higher round counts slow down both legitimate logins and offline cracking attempts.
-
----
+The `salt` and `rounds` (where present, e.g. `$6$rounds=65536$...`) directly affect cracking speed. Higher round counts slow down both legitimate logins and offline cracking attempts.
