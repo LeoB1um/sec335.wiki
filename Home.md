@@ -1,18 +1,19 @@
 # Loot
-Username | Password | Service
--- | -- | --
-bilbo | Rivendell107 | HTTP-GET
-bilbo.baggins | Frodo2013 | SSH
-boromir | BoRomir2000Z | —
-frodo | 1Brandywine | HTTP-GET
-frodo.baggins | Strider2020 | SSH
-galadriel | galadrielarwen111 | —
-gandalf.grey | gandalfrockyou | —
-peregrin.took | 28Peregrin | SSH
-pippin | adminPippin | HTTP-GET
-samwise | SamwiseGamgee19 | SSH
-samwise | RosieRosie | HTTP-GET
-samwise.gamgee | Mallorn79 | SSH
+Username | Password | Service | System | IP
+-- | -- | -- | -- | --
+bilbo | Rivendell107 | HTTP-GET | Bios | 10.0.5.21
+bilbo.baggins | Frodo2013 | SSH | Bios | 10.0.5.21
+boromir | BoRomir2000Z | — | Bios | 10.0.5.21
+frodo | 1Brandywine | HTTP-GET | Bios | 10.0.5.21
+frodo.baggins | Strider2020 | SSH | Bios | 10.0.5.21
+galadriel | galadrielarwen111 | — | Bios | 10.0.5.21
+gandalf.grey | gandalfrockyou | — | Bios | 10.0.5.21
+peregrin.took | 28Peregrin | SSH | Bios | 10.0.5.21
+pippin | adminPippin | HTTP-GET | Bios | 10.0.5.21
+samwise | RosieRosie | HTTP-GET | Bios | 10.0.5.21
+samwise | SamwiseGamgee19 | SSH | Cupcake | 10.0.5.28
+samwise.gamgee | Mallorn79 | SSH | Bios | 10.0.5.21
+
 
 ## Week 1
 - [[Week 1: Humble Beginnings]]
