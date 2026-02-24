@@ -6,6 +6,20 @@ This week was more so an introduction to the course more than anything. It mostl
 
 Penetration testing (Pentesting) is an authorized, simulated cyberattack on a system, network, or application to identify critical weaknesses and vulnerabilities that a bad actor could exploit. This is done by a licensed professional and is used as a proactive security exercise which mimics real-world attacks. The end goal of a pentest is to evaluate, test, and improve an organization's defense posture. It is also a position which relies heavily on rules, paperwork, team efforts, and authorization, since without the proper permissions you are just a regular hacker (very arrest-able).
 
+# Types of pentesting 
+## Black Box
+Black box penetration testing is an authorized, simulated cyberattack where testers have know knowledge about the systems they are testing. This Emulating real-world, unprivileged attackers.
+
+    Pros: Tester does not need to know programming; tests are conducted from a user perspective.
+    Cons: Redundant tests can occur, it cannot test specific code paths, and has a dependence on specifications.
+
+
+## White Box
+White box testing, or structural testing, is a software verification method where testers examine the internal code, logic, and structure of an application. Here a tester has full access to the code base and is able to parse through it to find exploits.
+
+    Pros: Enables code optimization and thorough testing of all internal paths.
+    Cons: Time-consuming, requires high programming expertise, and very expensive.
+
 
 # Tools
 This is a basic section giving an overview of the tools that we used for this week and what they do
