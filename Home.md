@@ -9,6 +9,7 @@ frodo.baggins | Strider2020 | SSH | Bios | 10.0.5.21
 galadriel | galadrielarwen111 | — | Bios | 10.0.5.21
 gandalf.grey | gandalfrockyou | — | Bios | 10.0.5.21
 peregrin.took | 28Peregrin | SSH | Bios | 10.0.5.21
+peregrin.took | 28Peregrin | SSH | Pippin | 10.0.5.25
 pippin | adminPippin | HTTP-GET | Bios | 10.0.5.21
 samwise | RosieRosie | HTTP-GET | Bios | 10.0.5.21
 samwise | SamwiseGamgee19 | SSH | Cupcake | 10.0.5.28
