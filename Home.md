@@ -61,3 +61,7 @@ This week had us password cracking and for this weeks reflection we got a couple
 - [[Week 5.1: Password‐Guessing]]
 - [Week 5.1: Code](https://github.com/LeoB1um/sec335/tree/main/week05)
 
+## Week 6
+
+
+- [[Week 6.1: Password-Cracking]]
