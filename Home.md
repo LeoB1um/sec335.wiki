@@ -1,8 +1,45 @@
 # Loot
-|Username|Password|service
-|-|-|-|
-|
+<html><body>
+<!--StartFragment--><html><head></head><body><p>Here's the corrected table:</p>
 
+Username | Password | Service
+-- | -- | --
+samwise | SamwiseGamgee19 | SSH
+samwise | RosieRosie | HTTP-GET
+bilbo | Rivendell107 | HTTP-GET
+frodo | 1Brandywine | HTTP-GET
+pippin | adminPippin | HTTP-GET
+samwise.gamgee | Mallorn79 | SSH
+bilbo.baggins | Frodo2013 | SSH
+frodo.baggins | Strider2020 | SSH
+peregrin.took | 28Peregrin | SSH
+gandalf.grey | gandalfrockyou | —
+galadriel | galadrielarwen111 | —
+boromir | BoRomir2000Z | —
+
+</body></html><!--EndFragment-->
+</body>
+</html><html><body>
+<!--StartFragment--><html><head></head><body><p>Here's the corrected table:</p>
+
+Username | Password | Service
+-- | -- | --
+samwise | SamwiseGamgee19 | SSH
+samwise | RosieRosie | HTTP-GET
+bilbo | Rivendell107 | HTTP-GET
+frodo | 1Brandywine | HTTP-GET
+pippin | adminPippin | HTTP-GET
+samwise.gamgee | Mallorn79 | SSH
+bilbo.baggins | Frodo2013 | SSH
+frodo.baggins | Strider2020 | SSH
+peregrin.took | 28Peregrin | SSH
+gandalf.grey | gandalfrockyou | —
+galadriel | galadrielarwen111 | —
+boromir | BoRomir2000Z | —
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 ## Week 1
 - [[Week 1: Humble Beginnings]]
 
