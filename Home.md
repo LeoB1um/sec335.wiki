@@ -62,6 +62,8 @@ This week had us password cracking and for this weeks reflection we got a couple
 - [Week 5.1: Code](https://github.com/LeoB1um/sec335/tree/main/week05)
 
 ## Week 6
+This lab was pretty straightforward with its explanation and execution. Here we learned about `hashcat` and `John the Ripper`, two password brute-forcers. Due to its simplicity I didn't experience any major roadblocks. Infact the bulk of this lab was mostly just waiting for hashcat and JtR to finish. The rest of it was just storing and sorting information that we collected. Although I did learn about the fact that stolen passwords in a database are referred to as loot which I found interesting. 
 
+Personally my opinion on password generators and managers are as follows. I feel that with password generators you end up with something that could be reverse engineered if the password is supposed to be human readable or just rememberable, but otherwise its going to be some random string of characters, which will definitly be secure, but unless you're using a password manager then good luck remembering them. As for password managers, I feel opposed to using them since as long as your passwords are written down somewhere there is always the chance that they can be stolen. But I digress. Depending on what password manager you use it will be more secure. Anything from a .txt file to something like nordpass or protonpass which is objectively more secure. But I want to still advocate for just remembering your passwords somehow. I feel like creating complex passwords that you can remember is a skill that creates the most security. But that's honestly just my opinion.  
 
 - [[Week 6.1: Password-Cracking]]
