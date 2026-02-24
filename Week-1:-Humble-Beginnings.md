@@ -1,6 +1,10 @@
 
 # Introduction
-This week was more so an introduction to the course more than anything. It mostly went over the syllabus and expectations for this class. Despite that we did get a basic assignment that did introduce us to some tools, as well as basic information for what Penetration testing actually is. Really it is quite interesting, once you get into what Ethical hacking is, on just how much paperwork you actually have to do and how strict the rules you have to follow are to maintain integrity. 
+This week was more so an introduction to the course more than anything. It mostly went over the syllabus and expectations for this class. Despite that we did get a basic assignment that did introduce us to some tools, as well as basic information for what Penetration testing actually is. Really it is quite interesting, once you get into what Ethical hacking is, on just how much paperwork you actually have to do and how strict the rules you have to follow are to maintain integrity.
+
+# What is Penetration Testing 
+
+Penetration testing (Pentesting) is an authorized, simulated cyberattack on a system, network, or application to identify critical weaknesses and vulnerabilities that a bad actor could exploit. This is done by a licensed professional and is used as a proactive security exercise which mimics real-world attacks. The end goal of a pentest is to evaluate, test, and improve an organization's defense posture. It is also a position which relies heavily on rules, paperwork, team efforts, and authorization, since without the proper permissions you are just a regular hacker (very arrest-able).
 
 
 # Tools
