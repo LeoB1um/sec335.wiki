@@ -1,3 +1,8 @@
+# Loot
+|Username|Password|service
+|-|-|-|
+|
+
 ## Week 1
 - [[Week 1: Humble Beginnings]]
 
