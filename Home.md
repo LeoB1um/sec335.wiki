@@ -69,3 +69,8 @@ This lab was pretty straightforward with its explanation and execution. Here we 
 Personally my opinion on password generators and managers are as follows. I feel that with password generators you end up with something that could be reverse engineered if the password is supposed to be human readable or just rememberable, but otherwise its going to be some random string of characters, which will definitly be secure, but unless you're using a password manager then good luck remembering them. As for password managers, I feel opposed to using them since as long as your passwords are written down somewhere there is always the chance that they can be stolen. But I digress. Depending on what password manager you use it will be more secure. Anything from a .txt file to something like nordpass or protonpass which is objectively more secure. But I want to still advocate for just remembering your passwords somehow. I feel like creating complex passwords that you can remember is a skill that creates the most security. But that's honestly just my opinion.  
 
 - [[Week 6.1: Password-Cracking]]
+
+## Week 7
+
+
+- [[Week 7: Exploting Pippin]]
