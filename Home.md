@@ -73,4 +73,4 @@ Personally my opinion on password generators and managers are as follows. I feel
 ## Week 7
 
 
-- [[Week 7: Exploting Pippin]]
+- [[Week 7: Exploiting Pippin]]
