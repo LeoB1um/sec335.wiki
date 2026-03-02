@@ -79,5 +79,6 @@ The next thing I want to point out are the passwords in this lab. First is compl
 
 Lastly, a smaller nitpick. The SysAdmin should not have root ssh enabled.
 
-- [[Week 7: Exploiting Pippin]]
+- [[Week 7.1: Exploiting Pippin]]
+- [[Week 7.2: Webshells]]
 - [Week 7: Code](https://github.com/LeoB1um/sec335/tree/main/week07)
