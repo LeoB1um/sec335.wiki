@@ -71,6 +71,13 @@ Personally my opinion on password generators and managers are as follows. I feel
 - [[Week 6.1: Password-Cracking]]
 
 ## Week 7
+This week was a bit of a combination between a bunch of skills that we learned in the last couple of weeks of this class, as well as pulling skills from other classes. But for the most part it was a test on location information that could be usable for exploitation. 
 
+Looking at the mistakes made by the System Admin there are a couple I would like to point out. The first and biggest flaw that made all of this possible was the fact that an insecure shell was running on port 21. If port 21 had been locked down, or even if the `anonymous` account wasn't enabled for the shell, none of what we did would have been possible. And then despite the rest of the server being vulnerable, this specific attack vector would not have been possible. 
+
+The next thing I want to point out are the passwords in this lab. First is complexity. Both passwords are terrible. The first password `1Tookie` is below the old 8 character minimum and it is probably possible to just brute-force the password with no outside information in under 12 hours just with every possible character combination. It is dependent on hardware but not expensive hardware. The 2nd password: `palentir` is even worse. While on the surface it doesn't seem to share any relation with the user, it is still an 8 character password, and can also be brute-forced in under a day. But worse than that its all lowercase and its the name of a company. Overall terrible decision making on password choice. But there is also the fact that this SysAdmin suffers from password reuse. Using `1Tookie` as both the user password and the MariaDB password and using `palentir` as both the root password and as a user on the site.
+
+Lastly, a smaller nitpick. The SysAdmin should not have root ssh enabled.
 
 - [[Week 7: Exploiting Pippin]]
+- [Week 7: Code](https://github.com/LeoB1um/sec335/tree/main/week07)
