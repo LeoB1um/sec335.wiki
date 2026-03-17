@@ -84,7 +84,6 @@ Lastly, a smaller nitpick. The SysAdmin should not have root ssh enabled.
 - [Week 7: Code](https://github.com/LeoB1um/sec335/tree/main/week07)
 
 ## Week 8
-#### Weevely
 I feel like out of all the reverse shells I used for this lab, weevely seemed to be the most secure out of the box for the bad actor. While it is still obvious in the TCP stream its not easily detectable by just looking for people running commands. The one thing I will say is that the `-h` help flag that weevely uses is a bit lacking in my opinion. I did have to look up how to actually use weevely since its not intuitive from the get go. But other than the small hiccup at the beginning it was just as easy to use as the other webshells. 
 
 For the reverse shell assignment, well it was also really straight forward. This week was a lot more, heres a thing, heres the command to use it, now it works. And that does make sense to me since this was the week before our break. Now one thing I am curious about is how to actually make these less detectable. As of right now, all the reverse shells leave a fairly obvious trace. While weevely does encrypt your actual commands it sill leaves its name in the TCP stream. The other webshells are even more obvious, just dumping your commands in plaintext in the TCP stream. So the one thing I want to dive a bit deeper into is A) just how easy is it to hide that, since its a dead giveaway and B) how does actually detect reverse shells if someone has made an effort to hide them.
